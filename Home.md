@@ -8,6 +8,7 @@ Right now, this guide mostly signposts to standards and guidance hosted elsewher
 
 #### [[Service delivery|Service delivery]]
 #### [[Design|Design]]
+#### [[Branding|Branding]]
 #### [[Clinical|Clinical]]
 #### [[Technology|Technology]]
 #### [[User research|User research]]
@@ -15,7 +16,7 @@ Right now, this guide mostly signposts to standards and guidance hosted elsewher
 #### [[Data|Data]]
 #### [[Identity|Identity]]
 #### [[Security and information governance|Security and information governance]]
-#### [[Branding|Branding]]
+#### [[Performance|Performance]]
 #### [[NHS.UK and GOV.UK domains|NHS.UK and GOV.UK domains]]
 #### [[Commercial|Commercial]]
 #### [[Governance, approvals and assurance|Governance, approvals and assurance]]
