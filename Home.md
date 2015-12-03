@@ -2,8 +2,6 @@
 
 This guide is designed to help everyone involved in building and delivering digital services in health and care.
 
-It compliments the [Government Service Design Manual](https://www.gov.uk/service-manual), and provides specific guidance for those working on health and care services.
-
 Right now, this guide mostly signposts to standards and guidance hosted elsewhere. Over time, we hope this guide evolves into a useful and practical resource for delivery teams.
 
 #### [[Service delivery|Service delivery]]
@@ -18,5 +16,15 @@ Right now, this guide mostly signposts to standards and guidance hosted elsewher
 #### [[Security and information governance|Security and information governance]]
 #### [[Performance|Performance]]
 #### [[nhs.uk and gov.uk domains|nhs.uk and gov.uk domains]]
+#### [[People and skills|People and skills]]
 #### [[Commercial|Commercial]]
 #### [[Governance, approvals and assurance|Governance, approvals and assurance]]
+
+### Get support
+
+* Join the health and care Slack community (open to multiple nhs.uk domains) or [request an invite](mailto:dan.sheldon@digital.nhs.uk). 
+
+### Other resources
+
+https://www.gov.uk/service-manual
+http://www.hscic.gov.uk/supportandguidance
