@@ -37,7 +37,7 @@ Undertaking projects without prior CO approval breaches both government and depa
 
 #### Who approves?
 
-All spending in the following categories requires approval from the **DH Digital Leader and the GDS approvals panel**:
+All spending in the following categories requires approval from the **DH Digital Leader and GDS**:
 
 * New websites
 * Domain registration (new domains)
@@ -45,20 +45,13 @@ All spending in the following categories requires approval from the **DH Digital
 * Digital transactions (new or redeveloped)
 * Identity assurance for the general public
 
-Any ‘business as usual’ changes, maintenance or refreshes: Includes: 
-Contracts (including amendments, extensions or renewals)
-Licences
-Expenditure through existing frameworks 
+All spending the following categories requires approval from the **DH Digital Leader and - if more than £100,000 is requested - GDS**
 
-Digital services
-User needs research
-Feasibility, discovery, pilot and/or proof of concept studies
-E-learning systems (if there is a citizen-facing element)
-
-
-If less than £100,000, DH Digital Leader.
-
-If more than £100,000,
-DH Digital Leader
-and
-GDS approvals panel
+* Any ‘business as usual’ changes, maintenance or refreshes: Includes: 
+* Contracts (including amendments, extensions or renewals)
+* Licences
+* Expenditure through existing frameworks 
+* Digital services
+* User needs research
+* Feasibility, discovery, pilot and/or proof of concept studies
+* E-learning systems (if there is a citizen-facing element)
