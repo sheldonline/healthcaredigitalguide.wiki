@@ -21,3 +21,8 @@
 
 * Provided by: HM Treasury
 * Applies to: agile digital and IT projects by government departments and agencies
+
+#### [Assurance and approvals for agile delivery of digital services](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/444588/MPA_Guidance_Assuring_Agile_Projects.pdf)
+
+* Provided by: Major Projects Authority
+* Applies to: agile projects by government departments and agencies
