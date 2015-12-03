@@ -26,5 +26,5 @@ Right now, this guide mostly signposts to standards and guidance hosted elsewher
 
 ### Other resources
 
-https://www.gov.uk/service-manual
-http://www.hscic.gov.uk/supportandguidance
+**[developer.nhs.uk](http://developer.nhs.uk/):** information and tools to help developers create software for health and social care.
+**[Government Service Design Manual](https://www.gov.uk/service-manual):** a pool of guidance and advice about how to design and build digital services from teams across government.
