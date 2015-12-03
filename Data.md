@@ -26,3 +26,8 @@
 
 * Provided by: NHS England
 * Applies to: data and system interoperability in health and care
+
+#### [Open data principles](https://www.gov.uk/service-manual/technology/open-data)
+
+* Provided by: Cabinet Office
+* Applies to: government data
