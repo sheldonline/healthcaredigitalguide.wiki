@@ -4,6 +4,7 @@ It compliments the [Government Service Design Manual](https://www.gov.uk/service
 
 Right now, this guide mostly signposts to standards and guidance hosted elsewhere. Over time, we hope this guide evolves into a useful and practical resource for delivery teams.
 
+#### [[Service delivery|Service delivery]]
 #### [[Design|Design]]
 #### Technology
 #### User research
