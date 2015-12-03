@@ -6,3 +6,8 @@
 
 * Provided by: MHRA
 * Applies to: private and public sector organisations providing digital services, software or systems with a medical purpose 
+
+#### [Health and wellness app specification](http://shop.bsigroup.com/forms/PASs/PAS-2772015/)
+
+* Provided by: BSI
+* Applies to: private and public sector organisations providing health and wellness apps
