@@ -13,6 +13,7 @@ Right now, this guide mostly signposts to standards and guidance hosted elsewher
 #### [[User research|User research]]
 #### [[Content|Content]]
 #### [[Data|Data]]
+#### [[Information security and governance|Information security and governance]]
 #### [[Identity|Identity]]
 #### [[Security and privacy|Security and privacy]]
 #### [[Branding|Branding]]
