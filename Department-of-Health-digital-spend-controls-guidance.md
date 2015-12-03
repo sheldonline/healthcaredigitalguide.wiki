@@ -11,7 +11,7 @@ Digital controls exist to make sure all digital products meet citizens’ needs 
 All new digital services must meet the Digital by Default Service Standard found in the Government Service Design Manual. All new web domains must clearly be exempt from GOV.UK and NHS.UK. Any questions or suggestions should be sent to the DH Digital Team.
 
 ### Digital assurance process
-
+***
 1. Pre-engagement: share quarterly strategic pipeline with DH Digital
 2. Discovery: 
 3. Submit control form to DH Digital Team 
@@ -20,7 +20,7 @@ All new digital services must meet the Digital by Default Service Standard found
 6. Continuous improvement
 
 ### Spend controls 
-
+***
 The Cabinet Office introduced efficiency controls in May 2010. All new ICT projects over £1m, all paid for communications, advertising and marketing activity, and all digital projects over £100,000 are subject to approval.
 
 #### Scope of controls
