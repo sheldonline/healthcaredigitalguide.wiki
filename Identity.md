@@ -12,6 +12,11 @@
 * Provided by: CESG / Cabinet Office
 * Applies to: identity proofing and verification of an individual using online government services
 
+#### [Identity Verification guidance for general practice online services](http://elearning.rcgp.org.uk/pluginfile.php/74124/mod_folder/content/0/PatientOnline-Identity_verification-guidance.pdf)
+
+* Provided by: NHS England and Royal College of GPs
+* Applies to: GPs and practice staff verifying the identities of patients to provide access to online services
+
 #### [Guidance on identity verification for Patient Online services in primary care](https://www.england.nhs.uk/wp-content/uploads/2015/03/identity-verification.pdf)
 
 * Provided by: NHS England
