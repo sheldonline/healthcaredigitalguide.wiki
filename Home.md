@@ -4,6 +4,8 @@ This guide is designed to help everyone involved in building and delivering digi
 
 Right now, this guide mostly signposts to standards and guidance hosted elsewhere. Over time, we hope this guide evolves into a useful and practical resource for delivery teams.
 
+### Topics
+
 #### [[Service delivery|Service delivery]]
 #### [[Design|Design]]
 #### [[Branding|Branding]]
@@ -19,6 +21,11 @@ Right now, this guide mostly signposts to standards and guidance hosted elsewher
 #### [[People and skills|People and skills]]
 #### [[Commercial|Commercial]]
 #### [[Governance, approvals and assurance|Governance, approvals and assurance]]
+
+### Quick guides
+
+* Developing a new website 
+* Getting approval
 
 ### Get support
 
