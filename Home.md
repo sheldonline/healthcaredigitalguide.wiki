@@ -14,7 +14,7 @@ Right now, this guide mostly signposts to standards and guidance hosted elsewher
 #### [[Content|Content]]
 #### [[Data|Data]]
 #### [[Identity|Identity]]
-#### [[Security, information governance and privacy|Security, information governance and privacy]]
+#### [[Security and information governance|Security and information governance]]
 #### [[Branding|Branding]]
 #### [[NHS.UK and GOV.UK domains|NHS.UK and GOV.UK domains]]
 #### [[Commercial|Commercial]]
