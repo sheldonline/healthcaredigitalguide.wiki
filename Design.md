@@ -2,4 +2,4 @@
 from the [Government Service Design Manual](https://www.gov.uk/service-manual)
 
 * Provided by: GDS
-* Mandatory: advisory for all central government departments and agencies
+* Applies to: advisory for all central government departments and agencies
