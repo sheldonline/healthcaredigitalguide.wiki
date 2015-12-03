@@ -55,3 +55,102 @@ All spending the following categories requires approval from the **DH Digital Le
 * User needs research
 * Feasibility, discovery, pilot and/or proof of concept studies
 * E-learning systems (if there is a citizen-facing element)
+
+### Getting approval
+***
+
+#### Pre-engagement
+
+Early engagement with the DH Digital Team is strongly encouraged. We provide you with support in iteratively developing your proposals and projects, as well as sharing best practice from others. The team also encourages joined-up working on similar proposals or existing services across organisational boundaries. 
+
+To help us, as well as discussing individual projects as they arise, ALB Digital Leaders should share a forward plan of digital activity with the team on a quarterly basis. We also expect project teams to be familiar with the guidance set out in the Government Service Design Manual, and reflect this in their spend requests. 
+
+Early engagement also allows the DH team to target support and plan engagement with GDS, which makes the whole approvals process quicker. Typically, approval can take anything from 2 to 6 months, from end to end. We want to speed this up.
+
+#### Discovery checklist
+
+The assurance team is looking for evidence that answers two questions about your digital idea - Is the right thing to do? Is the right way to do it?
+
+For every idea or proposition we look at, teams should be able to provide a good answer to 10 questions. These are the focus for every discovery phase of a project. Failing to consider or provide evidence for answering these questions is the most common reason for delay or rejection of ideas. 
+
+**1. Who are your users?**
+What are the defining characteristics (demographics, motivations, attitudes, behaviours) of the people using this service or website? How many are there? How many will need assisted digital support? 
+
+Evidence: User personas are a useful way of capturing this information. 
+
+What are their needs?
+What requirements will each user group have of your service? How will these differ for those using assisted digital channels?
+
+Evidence: A prioritised list of user stories is the best way to summarise your findings. There are many ways of gathering evidence to create these set out in the service manual.
+ 
+How are these needs being fulfilled now?
+How are users currently doing what they need to do? How successfully are they doing it?
+
+Evidence: User journeys document the paths users currently take in order to do what they want. 
+
+How does your idea fit with wider strategic objectives?
+What are your organisation’s high level objectives? How does your project align with these? Who are the key stakeholders and what are their expectations? How does it align with cross-government or health and social case objectives?
+
+Evidence: Your Digital Roadmap (that should be shared with the DH Digital team quarterly) should explain how your project fits in the context of your organisation’s strategic aims.
+
+What does your organisation currently do?
+What does analytics tell you about the current website or service? What technology contracts do you have in place? What length and cost are they? How many people work on the current website or service, and what do they do?
+
+Evidence: 
+
+Is anyone else doing / done anything similar?
+Have other departments, sectors or countries learned lessons from doing something similar? Have they created anything you can re-use? 
+
+Evidence: Sharing your plans with us early will allow us to help out by identifying any complimentary or contradictory projects elsewhere in government. You should also share plans with the ALB digital leaders group.
+
+What different options have you explored for delivering this? 
+Do you have a clear understanding of the different approaches or technology solutions that could meet the user needs identified? On what basis have you selected your preferred option?
+
+Evidence: We will look for teams to show evidence that they have considered how your internal team will work with the team building the digital project, that there is sufficient capability to build and run the finished product, how much it will cost and how you plan to procure external services.
+
+What is your overall plan for the project? 
+How will your idea be delivered in reality? How many sprints and periods of user testing do you expect? How long do you expect the discovery, alpha and beta phases to last?
+
+Evidence: 
+
+What is the detailed plan for the next phase?
+What ideas do you plan to test in this phase? What are your expected outcomes? How long will this phase last? How big is the team, what skills are in it, and how much will it cost?
+
+Evidence:
+
+How are you ensuring this product can be iteratively developed after launch?
+How will you measure success? What provision have you made to acquire and fund digital capability responsible for maintaining and improving this product?
+
+Evidence:
+
+
+
+
+The Spend Control Form 
+All requests for digital spend approval will need to be accompanied by a digital spend approval form. All proposals will be assessed by the DH Digital Team in the first instance. 
+
+All proposals must contain a minimum level of information that would satisfy the digital standards as described in the GDS Service Design Manual. 
+
+Where applications are above the DH delegated threshold, they will also be referred to GDS for assessment. GDS will not consider spend control forms that have not already been approved by the DH Digital Approvals Panel. Applicants submitting a spend control form to DH Digital will receive email confirmation of receipt within 5 days, followed by approval, rejection or a request for more information.
+
+Approval may include conditions, which will need to be included within the project development. If a project is rejected, the notice will be accompanied with the reasons why and, if possible, a suggested way forward or alternative solutions. 
+
+Service Assessments
+Service assessments are carried out on all transactional services; those that involve an exchange of information, money, rights, goods or some combination of these.
+
+GDS leads on the assessment of new or re-designed services that process, or are likely to process, transactional services that have a throughput of over 100,000 transactions. DH will assess services that do not meet this threshold. Service assessments take place at the end of alpha development, the end of beta development, and immediately before a live release.
+
+During assessment, a panel of expert assessors meets with representatives of the project. The panel is likely to include a technical architect, a user researcher and either a digital designer, delivery manager or product manager. A security specialist may also take part. The Service Manager and project team will be asked to explain a course of actions or decisions, and provide evidence to support their answers.  
+
+The panel will test a project against each of the 18 points of the standard. A copy of the prompts and evidence used by the assessors during an assessment can be found on the Government Service Design Manual. 
+
+In advance of the assessment, the service team will be asked to provide:
+
+a brief description of the service and its intended users
+details of the service(s) the new one will replace or complement
+where appropriate, an up-to-date link to the most recent version of the service 
+a high level technical architecture diagram 
+where appropriate, details of any outstanding security or privacy accreditation
+a demonstration of the digital service
+
+Following an assessment, the lead assessor will produce a report to the DH Digital Leader on the panel’s findings. This report is based on each of the service standards and will include observations that would be of help to the project.  The report will content a conclusion stating that the project has passed or failed the assessment.  If a project does not pass, the project will be asked to make corrections and resubmit.  Further spending on the project will not be approved without a remediation plan.
