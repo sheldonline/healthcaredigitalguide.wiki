@@ -17,6 +17,6 @@ Right now, this guide mostly signposts to standards and guidance hosted elsewher
 #### [[Identity|Identity]]
 #### [[Security and information governance|Security and information governance]]
 #### [[Performance|Performance]]
-#### [[NHS.UK and GOV.UK domains|NHS.UK and GOV.UK domains]]
+#### [[nhs.uk and gov.uk domains|nhs.uk and gov.uk domains]]
 #### [[Commercial|Commercial]]
 #### [[Governance, approvals and assurance|Governance, approvals and assurance]]
