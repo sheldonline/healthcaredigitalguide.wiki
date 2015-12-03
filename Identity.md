@@ -11,3 +11,13 @@
 
 * Provided by: CESG / Cabinet Office
 * Applies to: identity proofing and verification of an individual using online government services
+
+#### [Guidance on identity verification for Patient Online services in primary care](https://www.england.nhs.uk/wp-content/uploads/2015/03/identity-verification.pdf)
+
+* Provided by: NHS England
+* Applies to: GPs and practice staff verifying the identities of patients to provide access to online services
+
+#### [NHS Number guidance](http://systems.hscic.gov.uk/nhsnumber/staff/guidance)
+
+* Provided by: HSCIC
+* Applies to: all Health and Social Care organisations using or planning to use NHS numbers
