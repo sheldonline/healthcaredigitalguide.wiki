@@ -5,7 +5,7 @@ This guide is designed to help everyone involved in building and delivering digi
 Right now, this guide mostly signposts to standards and guidance hosted elsewhere. Over time, we hope this guide evolves into a useful and practical resource for delivery teams.
 
 ## Topics
-***
+
 #### [[Service delivery|Service delivery]]
 #### [[Design|Design]]
 #### [[Branding|Branding]]
@@ -23,16 +23,16 @@ Right now, this guide mostly signposts to standards and guidance hosted elsewher
 #### [[Governance, approvals and assurance|Governance, approvals and assurance]]
 
 ## Quick guides
-***
+
 #### [[Developing a new website|Developing a new website]]
 #### [[Getting approval|Getting approval]]
 #### [[Prototyping NHS.UK services|Prototyping NHS.UK services]]
 
-### Get support
+## Get support
 
 * **[Join the health and care Slack community](https://healthandcaredigital.slack.com)** (open to multiple nhs.uk domains) or [request an invite](mailto:dan.sheldon@digital.nhs.uk). 
 
-### Other resources
+## Other resources
 
 * **[developer.nhs.uk](http://developer.nhs.uk/):** information and tools to help developers create software for health and social care.
 
