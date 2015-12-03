@@ -1,6 +1,6 @@
 ### Standards
 
-[NHS Number standards](http://systems.hscic.gov.uk/nhsnumber/staff/standards)
+#### [NHS Number standards](http://systems.hscic.gov.uk/nhsnumber/staff/standards)
 
 * Provided by: HSCIC
 * Applies to: all Health and Social Care organisations using or planning to use NHS numbers
