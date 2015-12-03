@@ -1,7 +1,5 @@
-### [Resources for designers](https://www.gov.uk/service-manual/designers)
-from the Government Service Design Manual
+#### [Resources for designers](https://www.gov.uk/service-manual/designers)
+from the [Government Service Design Manual](https://www.gov.uk/service-manual)
 
 * Provided by: GDS
 * Mandatory: advisory for all central government departments and agencies
-* In scope: 
-
