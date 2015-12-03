@@ -2,6 +2,9 @@
 
 #### [Digital by Default service standard](https://www.gov.uk/service-manual/digital-by-default)
 
+* Provided by: GDS
+* Applies to: all new or redesigned digital services provided by central government departments and agencies. [Read more about the scope of the standard](https://www.gov.uk/service-manual/digital-by-default/scope-of-the-standard.html).
+
 ### Guidance
 
 [Resources for designers](https://www.gov.uk/service-manual/designers)
