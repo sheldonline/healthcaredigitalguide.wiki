@@ -9,6 +9,15 @@
 
 #### [Cabinet Office spend controls guidance](https://www.gov.uk/government/publications/cabinet-office-controls)
 
-* Provided by: GDS
+* Provided by: Cabinet Office
 * Applies to: all technology and digital spend by government departments and agencies
 
+#### [The Green Book: appraisal and evaluation in central government](https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-governent)
+
+* Provided by: HM Treasury
+* Applies to: all public expenditure by government departments and agencies
+
+#### [Agile digital and IT projects: clarification of business case guidance](https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-governent/agile-digital-and-it-projects-clarification-of-business-case-guidance)
+
+* Provided by: HM Treasury
+* Applies to: agile digital and IT projects by government departments and agencies
