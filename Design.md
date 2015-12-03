@@ -33,7 +33,7 @@ from the [Government Service Design Manual](https://www.gov.uk/service-manual)
 * Provided by: NHS.UK
 * Applies to: useful for teams developing NHS.UK services
 
-#### [GOV.UK frontend libraries](https://www.gov.uk/service-manual/user-centred-design/resources/shared-asset-libraries.html) 
+#### [GOV.UK frontend asset libraries](https://www.gov.uk/service-manual/user-centred-design/resources/shared-asset-libraries.html) 
 
 * Provided by: GOV.UK
 * Applies to: useful for teams developing GOV.UK services
