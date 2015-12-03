@@ -5,6 +5,8 @@
 * Provided by: GDS
 * Applies to: central government departments and agencies spending money on technology 
 
+### Guidance
+
 #### [Network principles](https://www.gov.uk/government/publications/network-principles/network-principles)
 
 * Provided by: GDS
