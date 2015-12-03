@@ -26,7 +26,7 @@ from the [Government Service Design Manual](https://www.gov.uk/service-manual)
 
 #### [Design patterns hackpad](https://designpatterns.hackpad.com/List-of-design-patterns-0eUk1OdHvql)
 
-* Provided by: GDS
+* Provided by: cross-government design community
 * Applies to: all central government departments and agencies
 
 ### Code
