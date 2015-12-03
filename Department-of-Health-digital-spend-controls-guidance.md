@@ -12,24 +12,15 @@ All new digital services must meet the Digital by Default Service Standard found
 
 ### Digital assurance process
 
-Stage
-Actions
-What’s assessed?
-0.   Pre-engagement
-Share quarterly strategic pipeline with DH Digital
 
-Strategic pipeline
-Discovery 
+0. Pre-engagement: share quarterly strategic pipeline with DH Digital
+1. Discovery 
 
 Complete Discovery checklist
 Discuss concept with DH Digital
 Notify other functions (including finance) of spending plans
 
-
-Discovery checklist
-
-
-Submit control form to DH Digital Team 
+2. Submit control form to DH Digital Team 
 
 Complete spend control form
 Complete additional supporting material required by other functions
