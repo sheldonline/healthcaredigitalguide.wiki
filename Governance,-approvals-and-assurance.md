@@ -12,6 +12,11 @@
 * Provided by: Cabinet Office
 * Applies to: all technology and digital spend by government departments and agencies
 
+#### [[Department of Health digital spend controls guidance|Department of Health digital spend controls guidance]]
+
+* Provided by: Department of Health
+* Applies to: all digital spend by Department of Health and its agencies
+
 #### [The Green Book: appraisal and evaluation in central government](https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-governent)
 
 * Provided by: HM Treasury
