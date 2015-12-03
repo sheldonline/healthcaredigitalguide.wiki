@@ -163,3 +163,39 @@ where appropriate, details of any outstanding security or privacy accreditation
 a demonstration of the digital service
 
 Following an assessment, the lead assessor will produce a report to the DH Digital Leader on the panel’s findings. This report is based on each of the service standards and will include observations that would be of help to the project.  The report will content a conclusion stating that the project has passed or failed the assessment.  If a project does not pass, the project will be asked to make corrections and resubmit.  Further spending on the project will not be approved without a remediation plan.
+
+### Other considerations
+***
+
+#### Post Approval Changes 
+
+As a proposal moves through the alpha, beta, etc stages of approval, it is expected that some aspects may change. This could include cost. These changes should always be refinements of accuracy, rather than unplanned developments or increases in costs. 
+
+When approval is given, this is the maximum spend available to the project and must not be exceeded without a further submission. Any project that is likely to exceed the approved cost must be resubmitted for approval before any further funds can be used.  Approval of additional funds is not automatic and may be rejected.
+
+#### Retrospective Cases
+
+In extreme circumstances it may be necessary to apply for retrospective approval.  In this case the same set of information needs to be provided at the same level of detail as would be provided for a non-retrospective application.  This will need to be accompanied by an explanation as to why the submission is retrospective and what steps are being taken to avoid any repeat of this situation.  
+
+It should be noted that there is no guarantee that approval will be granted, which may result in services being withdrawn.  
+  
+#### Calculating budgets
+
+Approval should be sought for the full lifetime cost of the service. In this context, a lifetime cost means the total cost of ownership, not just the costs relating to development, initial purchases or site build. 
+
+All applications, including concept and discovery, need to provide the likely budget requirement.  At a high level, this budget should indicate the split between admin, programme and/or capital, and confirmation that the costs can be met from within your existing allocation, or if funding is to be transferred in from elsewhere. Cost can be estimated, but should be broken down by activities such as research, development, project management and technology.  It is important to include the cost of any irrecoverable VAT.
+
+For in-house managed digital activity, you might not have as detailed costs as you would have from a commercial proposal. However, it is expected that your submission for spend approval will include an estimated internal cost for the entire project. The cost should take account of any opportunity costs; cost that would occur from resources and people involved in a digital project that may have been deployed elsewhere.
+
+Digital controls apply where the development is done by contractors or contingent labour, and these costs must be reflected in the approvals submission. Intentionally dividing a programme into smaller elements to avoid the controls process is itself a serious breach of the controls.
+
+#### Mobile apps
+
+The use of mobile apps is not a replacement for building a mobile responsive website. Stand-alone apps will only be considered for approval once a core web service works well on all mobile devices. If you think there is a good case for the inclusion of a mobile app as part of your digital project, you should speak with the DH Digital Team and provide clear evidence of the user need that can only be fulfilled with this solution. 
+
+Approval is also required for spend on existing mobile apps, including upgrades or redesign, including apps developed by partner organisations. Your spend request should be accompanied by convincing evidence to support the continuation of the existing mobile app
+
+There are some instances when a native mobile app would be of value to the user. These include, but are not limited to:
+
+* Where digital information is essential without an internet connection.  A good example of this is the NICE Guidance app. 
+* Where there is a need or a user demand for continued engagement with the mobile app - regularly using it or updating data. A good example of this is Public Health England’s Couch to 5k mobile app.
