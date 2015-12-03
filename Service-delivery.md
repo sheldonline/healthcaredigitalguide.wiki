@@ -7,8 +7,7 @@
 
 ### Guidance
 
-[Resources for designers](https://www.gov.uk/service-manual/designers)
-from the [Government Service Design Manual](https://www.gov.uk/service-manual)
+[Service standard prompts and evidence](Service standard prompts and evidence)
 
 * Provided by: GDS
-* Applies to: all central government departments and agencies, useful for everyone
+* Applies to: all new or redesigned digital services provided by central government departments and agencies. [Read more about the scope of the standard](https://www.gov.uk/service-manual/digital-by-default/scope-of-the-standard.html).
