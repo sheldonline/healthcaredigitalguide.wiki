@@ -27,6 +27,11 @@
 * Provided by: NHS England
 * Applies to: GPs and practice staff verifying the identities of patients to provide access to online services
 
+#### [Guidance to GP practices on GP patient registration fraud](http://www.hmr.nhs.uk/attachments/article/82/gp-patient-registration-fraud.pdf)
+
+* Provided by: NHS Counter Fraud Service
+* Applies to: GPs and practice staff registering new patients
+
 #### [NHS Number guidance](http://systems.hscic.gov.uk/nhsnumber/staff/guidance)
 
 * Provided by: HSCIC
