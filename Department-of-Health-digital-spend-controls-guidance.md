@@ -34,3 +34,31 @@ Spend controls apply to any central government or ALB spend regardless of the so
 #### Non-compliance
 
 Undertaking projects without prior CO approval breaches both government and department policy. If an organisation does not take steps to rectify such a breach with the CO’s support, the Minister for the Cabinet Office will notify the Public Accounts Committee and the Public Expenditure (Efficiency and Reform) Committee.
+
+#### Who approves?
+
+All spending in the following categories requires approval from the **DH Digital Leader and the GDS approvals panel**:
+
+* New websites
+* Domain registration (new domains)
+* Mobile apps
+* Digital transactions (new or redeveloped)
+* Identity assurance for the general public
+
+Any ‘business as usual’ changes, maintenance or refreshes: Includes: 
+Contracts (including amendments, extensions or renewals)
+Licences
+Expenditure through existing frameworks 
+
+Digital services
+User needs research
+Feasibility, discovery, pilot and/or proof of concept studies
+E-learning systems (if there is a citizen-facing element)
+
+
+If less than £100,000, DH Digital Leader.
+
+If more than £100,000,
+DH Digital Leader
+and
+GDS approvals panel
