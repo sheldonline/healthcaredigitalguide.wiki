@@ -12,40 +12,25 @@ All new digital services must meet the Digital by Default Service Standard found
 
 ### Digital assurance process
 
+1. Pre-engagement: share quarterly strategic pipeline with DH Digital
+2. Discovery: 
+3. Submit control form to DH Digital Team 
+4. Assessment against standards
+5. Approval
+6. Continuous improvement
 
-0. Pre-engagement: share quarterly strategic pipeline with DH Digital
-1. Discovery 
+### Spend controls 
 
-Complete Discovery checklist
-Discuss concept with DH Digital
-Notify other functions (including finance) of spending plans
+The Cabinet Office introduced efficiency controls in May 2010. All new ICT projects over £1m, all paid for communications, advertising and marketing activity, and all digital projects over £100,000 are subject to approval.
 
-2. Submit control form to DH Digital Team 
+#### Scope of controls
 
-Complete spend control form
-Complete additional supporting material required by other functions
-Spending control form reviewed by Digital Leader
+All central government bodies and ALBs are subject to these controls. This includes the Department of Health (DH), all arm’s-length bodies and organisations that are funded by DH or an ALB such as Genomics England or Skills for Care.
 
-Spending control form
-Assessment against standards
+The controls do not apply to Clinical Commissioning Groups, Commissioning Support Units or the local NHS. However, if any of the above bodies are asked or commissioned to run a project and is given additional funds by DH and or an ALB or any other controlled body then the controls follow the funding and the activity is in scope. 
 
+Spend controls apply to any central government or ALB spend regardless of the source of funding or the spending route. DH and ALB teams must also follow their delegated financial approval limits, and submit to the Investment Approvals section in DH Group Finance if an investment is more than £5m whole life cost.  
 
-DH Digital assessment meeting
-GDS assessment meeting if proposed spend is above £100,000, service handles 100k transactions
+#### Non-compliance
 
-
-Digital by Default service standard: prompts and evidence
-Approval
-
-
-GDS and/or DH approves proposed spending 
-Project team adopts any conditions
-
-Alignment to Government as a Platform strategy
-Continuous improvement
-
-
-Data published on GOV.UK Performance Platform
-
-
-Performance Platform metrics
+Undertaking projects without prior CO approval breaches both government and department policy. If an organisation does not take steps to rectify such a breach with the CO’s support, the Minister for the Cabinet Office will notify the Public Accounts Committee and the Public Expenditure (Efficiency and Reform) Committee.
