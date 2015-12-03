@@ -74,59 +74,67 @@ The assurance team is looking for evidence that answers two questions about your
 For every idea or proposition we look at, teams should be able to provide a good answer to 10 questions. These are the focus for every discovery phase of a project. Failing to consider or provide evidence for answering these questions is the most common reason for delay or rejection of ideas. 
 
 **1. Who are your users?**
+
 What are the defining characteristics (demographics, motivations, attitudes, behaviours) of the people using this service or website? How many are there? How many will need assisted digital support? 
 
 Evidence: User personas are a useful way of capturing this information. 
 
-What are their needs?
+**2. What are their needs?**
+
 What requirements will each user group have of your service? How will these differ for those using assisted digital channels?
 
 Evidence: A prioritised list of user stories is the best way to summarise your findings. There are many ways of gathering evidence to create these set out in the service manual.
  
-How are these needs being fulfilled now?
+**3. How are these needs being fulfilled now?**
+
 How are users currently doing what they need to do? How successfully are they doing it?
 
 Evidence: User journeys document the paths users currently take in order to do what they want. 
 
-How does your idea fit with wider strategic objectives?
+**4. How does your idea fit with wider strategic objectives?**
+
 What are your organisation’s high level objectives? How does your project align with these? Who are the key stakeholders and what are their expectations? How does it align with cross-government or health and social case objectives?
 
 Evidence: Your Digital Roadmap (that should be shared with the DH Digital team quarterly) should explain how your project fits in the context of your organisation’s strategic aims.
 
-What does your organisation currently do?
+**5. What does your organisation currently do?**
+
 What does analytics tell you about the current website or service? What technology contracts do you have in place? What length and cost are they? How many people work on the current website or service, and what do they do?
 
 Evidence: 
 
-Is anyone else doing / done anything similar?
+**6. Is anyone else doing / done anything similar?** 
+
 Have other departments, sectors or countries learned lessons from doing something similar? Have they created anything you can re-use? 
 
 Evidence: Sharing your plans with us early will allow us to help out by identifying any complimentary or contradictory projects elsewhere in government. You should also share plans with the ALB digital leaders group.
 
-What different options have you explored for delivering this? 
+**7. What different options have you explored for delivering this?**
+
 Do you have a clear understanding of the different approaches or technology solutions that could meet the user needs identified? On what basis have you selected your preferred option?
 
 Evidence: We will look for teams to show evidence that they have considered how your internal team will work with the team building the digital project, that there is sufficient capability to build and run the finished product, how much it will cost and how you plan to procure external services.
 
-What is your overall plan for the project? 
+**8. What is your overall plan for the project?**
+
 How will your idea be delivered in reality? How many sprints and periods of user testing do you expect? How long do you expect the discovery, alpha and beta phases to last?
 
 Evidence: 
 
-What is the detailed plan for the next phase?
+**9. What is the detailed plan for the next phase?**
+
 What ideas do you plan to test in this phase? What are your expected outcomes? How long will this phase last? How big is the team, what skills are in it, and how much will it cost?
 
 Evidence:
 
-How are you ensuring this product can be iteratively developed after launch?
+**10. How are you ensuring this product can be iteratively developed after launch?**
+
 How will you measure success? What provision have you made to acquire and fund digital capability responsible for maintaining and improving this product?
 
 Evidence:
 
+#### The spend control form 
 
-
-
-The Spend Control Form 
 All requests for digital spend approval will need to be accompanied by a digital spend approval form. All proposals will be assessed by the DH Digital Team in the first instance. 
 
 All proposals must contain a minimum level of information that would satisfy the digital standards as described in the GDS Service Design Manual. 
@@ -135,7 +143,8 @@ Where applications are above the DH delegated threshold, they will also be refer
 
 Approval may include conditions, which will need to be included within the project development. If a project is rejected, the notice will be accompanied with the reasons why and, if possible, a suggested way forward or alternative solutions. 
 
-Service Assessments
+####Service Assessments
+
 Service assessments are carried out on all transactional services; those that involve an exchange of information, money, rights, goods or some combination of these.
 
 GDS leads on the assessment of new or re-designed services that process, or are likely to process, transactional services that have a throughput of over 100,000 transactions. DH will assess services that do not meet this threshold. Service assessments take place at the end of alpha development, the end of beta development, and immediately before a live release.
