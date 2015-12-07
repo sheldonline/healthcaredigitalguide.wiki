@@ -1,12 +1,14 @@
 This page sets out the spend controls processes that apply to digital services and websites. It has been written for all DH and ALB teams working on digital projects. 
 
-DH follows the controls and standards set down by the Cabinet Office. Controls exist to make sure all digital products meet citizens’ needs and are cost-effective. Approval is required for: 
+DH follows the controls and standards set down by the Cabinet Office. The controls exist to make sure all digital products meet citizens’ needs and are cost-effective. Approval is required for: 
 
 * all spending on websites or digital services.
-* setting up new website domains not on GOV.UK or NHS.UK.
+* setting up new website domains not on (GOV.UK)[www.gov.uk] or NHS.UK.
 * any digital elements of a wider communications campaign.
 
-All new digital services must meet the Digital by Default Service Standard found in the Government Service Design Manual. All new web domains must clearly be exempt from GOV.UK and NHS.UK. Any questions or suggestions should be sent to the DH Digital Team.
+All new digital services must meet the (Digital by Default Service Standard)[https://www.gov.uk/service-manual/digital-by-default] found in the (Government Service Design Manual)[https://www.gov.uk/service-manual]. All new web domains must clearly be exempt from (GOV.UK)[www.gov.uk] and NHS.UK. 
+
+Questions or suggestions should be sent to DigitalProjects@dh.gsi.gov.uk.
 
 ### Digital assurance process
 ***
@@ -17,57 +19,35 @@ All new digital services must meet the Digital by Default Service Standard found
 5. Approval
 6. Continuous improvement
 
-### Spend controls 
+**_NEEDS TO BE TURNED INTO A DIAGRAM_**
+
+### Am I subject to controls? 
 ***
 Since 2010, all new ICT projects over £1m, all paid for communications, advertising and marketing activity, and all digital projects over £100,000 are subject to controls.
-
-#### Scope of controls
 
 The controls **apply** to all central government bodies and ALBs. This includes organisations that are funded by DH or an ALB such as Genomics England or Skills for Care.
 
 The controls **do not apply** to Clinical Commissioning Groups, Commissioning Support Units or the local NHS. However, if these organisations are commissioned to run a project and given additional funds by DH and or any other controlled body, then the controls will apply to that funding and activity. 
 
-Spend controls apply to any central government or ALB spending regardless of the funding source. DH and ALB teams must also follow their delegated financial approval limits, and submit to the Investment Approvals section of DH Group Finance if the lifetime investment cost is more than £5m.  
+Spend controls apply regardless of the funding source. DH and ALB teams must also follow their delegated financial approval limits, and submit to the Investment Approvals section of DH Group Finance if the lifetime investment cost is more than £5m.  
 
-#### Non-compliance
+### What do I need to do to first?
 
-Undertaking projects without prior CO approval breaches both government and department policy. If an organisation does not take steps to rectify such a breach with the CO’s support, the Minister for the Cabinet Office will notify the Public Accounts Committee and the Public Expenditure (Efficiency and Reform) Committee.
-
-#### Who approves spending?
-
-All spending in the following categories requires approval from the **DH Digital Leader and GDS**:
-
-* New websites
-* Domain registration (new domains)
-* Mobile apps
-* Digital transactions (new or redeveloped)
-* Identity assurance for the general public
-
-Spending on the following items requires approval from the **DH Digital Leader**. If the total amount is more than £100,000 is requested, **GDS** must also approve:
-
-* Any ‘business as usual’ changes, maintenance or refreshes 
-* Contracts (including amendments, extensions or renewals)
-* Licences
-* Expenditure through existing frameworks 
-* Digital services
-* User needs research
-* Feasibility, discovery, pilot and/or proof of concept studies
-* E-learning systems (if there is a citizen-facing element)
-
-### Getting approval
-***
+Typically, approval can take anything from 2 to 6 months, from end to end. Early engagement with the DH Digital Team is strongly encouraged, as it helps speed this up. We can support you with developing your proposals and projects, as well as sharing best practice from others. 
 
 #### Starting out
 
-Early engagement with the DH Digital Team is strongly encouraged. We can support you with developing your proposals and projects, as well as sharing best practice from others. 
+As well as discussing individual projects as they arise, ALB Digital Leaders should share a **forward plan of digital activity** with the team on a quarterly basis. This should set out what is happening when, and how it fits with the strategic plans of the organisation. 
 
-To help us, as well as discussing individual projects as they arise, ALB Digital Leaders should share a forward plan of digital activity with the team on a quarterly basis. We also expect project teams to be familiar with the guidance set out in the Government Service Design Manual, and reflect this in their requests. 
+We also expect project teams to **read existing guidance** set out in the (Government Service Design Manual)[https://www.gov.uk/service-manual], and elsewhere on this wiki. 
 
-Early engagement also allows the DH team to target support and plan engagement with GDS, which makes the whole approvals process quicker. Typically, approval can take anything from 2 to 6 months, from end to end. We want to speed this up.
+Early engagement allows the DH team to target support and plan **engagement with GDS**, which makes the whole approvals process more straightforward later on. 
 
-#### Discovery checklist
+#### Running a successful discovery
 
-For every idea or proposition, teams should be able to provide evidence that answers 10 key questions before they apply for substantial investment. These are provide a focus for the discovery phase of a project. Failing to consider or provide evidence for answering these questions is the most common reason for delayed approvals. 
+Before coming to the DH team with a digital service proposition, teams should be able to provide evidence that answers 10 key questions. These provide a focus for the (discovery phase of a project)[https://www.gov.uk/service-manual/phases/discovery.html]. 
+
+Failing to answer these questions with clear evidence is the most common reason for delayed approvals. 
 
 **1. Who are your users?**
 
@@ -97,7 +77,7 @@ Evidence: Your Digital Roadmap (that should be shared with the DH Digital team q
 
 What does [analytics](https://www.gov.uk/service-manual/making-software/analytics-tools.html) tell you about the current website or service? What technology contracts do you have in place? What length and cost are they? How many people work on the current website or service, and what do they do?
 
-Evidence: 
+Evidence: Facts and figures on current services, including performance data, the number of users and costs, are valuable in building a stronger case for investment. 
 
 **6. Is anyone else doing / done anything similar?** 
 
@@ -131,13 +111,11 @@ Evidence:
 
 #### The spend control form 
 
-All requests for digital spend approval will need to be accompanied by a digital spend approval form. All proposals will be assessed by the DH Digital Team in the first instance. 
+Once you have completed a discovery phase, you should have much of the evidence needed to fill out a spending control form. All requests for digital spend approval will need to be accompanied one of these, to be assessed by the DH Digital Team in the first instance. GDS will not consider spend control forms that have not already been approved by the DH Digital Approvals Panel. 
 
-All proposals must contain a minimum level of information that would satisfy the digital standards as described in the GDS Service Design Manual. 
+Applicants submitting a spend control form to DH Digital will receive email confirmation of receipt within 5 days, followed by approval, rejection or a request for more information.
 
-Where applications are above the DH delegated threshold, they will also be referred to GDS for assessment. GDS will not consider spend control forms that have not already been approved by the DH Digital Approvals Panel. Applicants submitting a spend control form to DH Digital will receive email confirmation of receipt within 5 days, followed by approval, rejection or a request for more information.
-
-Approval may include conditions, which will need to be included within the project development. If a project is rejected, the notice will be accompanied with the reasons why and, if possible, a suggested way forward or alternative solutions. 
+Approvals may include conditions, which will need to be included within the project development. If a project is rejected, the notice will be accompanied with the reasons why and, if possible, a suggested way forward or alternative solutions. 
 
 ####Service Assessments
 
@@ -151,17 +129,38 @@ The panel will test a project against each of the 18 points of the standard. A c
 
 In advance of the assessment, the service team will be asked to provide:
 
-a brief description of the service and its intended users
-details of the service(s) the new one will replace or complement
-where appropriate, an up-to-date link to the most recent version of the service 
-a high level technical architecture diagram 
-where appropriate, details of any outstanding security or privacy accreditation
-a demonstration of the digital service
+* a brief description of the service and its intended users
+* details of the service(s) the new one will replace or complement
+* where appropriate, an up-to-date link to the most recent version of the service 
+* a high level technical architecture diagram 
+* where appropriate, details of any outstanding security or privacy accreditation
+* a demonstration of the digital service
 
 Following an assessment, the lead assessor will produce a report to the DH Digital Leader on the panel’s findings. This report is based on each of the service standards and will include observations that would be of help to the project.  The report will content a conclusion stating that the project has passed or failed the assessment.  If a project does not pass, the project will be asked to make corrections and resubmit.  Further spending on the project will not be approved without a remediation plan.
 
 ### Other considerations
 ***
+
+#### Who approves spending?
+
+All spending in the following categories requires approval from the **DH Digital Leader and GDS**:
+
+* New websites
+* Domain registration (new domains)
+* Mobile apps
+* Digital transactions (new or redeveloped)
+* Identity assurance for the general public
+
+Spending on the following items requires approval from the **DH Digital Leader**. If the total amount is more than £100,000 is requested, **GDS** must also approve:
+
+* Any ‘business as usual’ changes, maintenance or refreshes 
+* Contracts (including amendments, extensions or renewals)
+* Licences
+* Expenditure through existing frameworks 
+* Digital services
+* User needs research
+* Feasibility, discovery, pilot and/or proof of concept studies
+* E-learning systems (if there is a citizen-facing element)
 
 #### Post Approval Changes 
 
