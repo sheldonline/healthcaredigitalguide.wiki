@@ -31,9 +31,9 @@ The controls **do not apply** to Clinical Commissioning Groups, Commissioning Su
 
 Spend controls apply regardless of the funding source. DH and ALB teams must also follow their delegated financial approval limits, and submit to the Investment Approvals section of DH Group Finance if the lifetime investment cost is more than £5m.  
 
-### What do I need to do to first?
+### What do I need to do?
 
-Typically, approval can take anything from 2 to 6 months, from end to end. Early engagement with the DH Digital Team is strongly encouraged, as it helps speed this up. We can support you with developing your proposals and projects, as well as sharing best practice from others. 
+Early engagement with the DH Digital Team is strongly encouraged, as it helps speed up the approvals process. We can support you with developing your proposals and projects, as well as sharing best practice from others. For teams to get the best out of us, there are a few simple things they should focus on. 
 
 #### Starting out
 
@@ -53,63 +53,63 @@ Failing to answer these questions with clear evidence is the most common reason 
 
 What are the defining characteristics (demographics, motivations, attitudes, behaviours) of the people using this service or website? How many are there? How many will need assisted digital support? 
 
-Evidence: [User personas and stories](https://www.gov.uk/service-manual/agile/writing-user-stories.html) are a useful way of capturing this information. 
+[User personas and stories](https://www.gov.uk/service-manual/agile/writing-user-stories.html) are a great way of capturing this information. 
 
 **2. What are their needs?**
 
 What requirements will each user group have of your service? How will these differ for those using assisted digital channels?
 
-Evidence: A prioritised list of [user stories](https://www.gov.uk/service-manual/agile/writing-user-stories.html) is the best way to summarise your findings. 
+A prioritised list of [user stories](https://www.gov.uk/service-manual/agile/writing-user-stories.html) is the best way to summarise your findings. 
  
 **3. How are these needs being fulfilled now?**
 
 How are users currently doing what they need to do? How successfully are they doing it?
 
-Evidence: [User journeys](http://theuxreview.co.uk/user-journeys-beginners-guide/) document the paths users currently take in order to do what they want. 
+[User journeys](http://theuxreview.co.uk/user-journeys-beginners-guide/) document the paths users currently take in order to do what they want. 
 
 **4. How does your idea fit with wider strategic objectives?**
 
 What are your organisation’s high level objectives? How does your project align with these? Who are the key stakeholders and what are their expectations? How does it align with cross-government or health and social case objectives?
 
-Evidence: Your Digital Roadmap (that should be shared with the DH Digital team quarterly) should explain how your project fits in the context of your organisation’s strategic aims.
+Your Digital Roadmap (that should be shared with the DH Digital team quarterly) should explain how your project fits in the context of your organisation’s strategic aims.
 
 **5. What does your organisation currently do?**
 
 What does [analytics](https://www.gov.uk/service-manual/making-software/analytics-tools.html) tell you about the current website or service? What technology contracts do you have in place? What length and cost are they? How many people work on the current website or service, and what do they do?
 
-Evidence: Facts and figures on current services, including performance data, the number of users and costs, are valuable in building a stronger case for investment. 
+Facts and figures on current services, including performance data, the number of users and costs, are invaluable for building a strong investment case. 
 
 **6. Is anyone else doing / done anything similar?** 
 
 Have other departments, sectors or countries learned lessons from doing something similar? Have they created anything you can re-use? 
 
-Evidence: Sharing your plans with us early will allow us to help out by identifying any complimentary or contradictory projects elsewhere in government. You should also share plans with the ALB digital leaders group.
+Sharing your plans with us means we can identify any complimentary or contradictory projects elsewhere in government. You should also share plans with the ALB digital leaders group.
 
 **7. What different options have you explored for delivering this?**
 
 Do you have a clear understanding of the different approaches or technology solutions that could meet the user needs identified? On what basis have you selected your preferred option?
 
-Evidence: We will look for teams to show evidence that they have considered how your internal team will work with the team building the digital project, that there is sufficient capability to build and run the finished product, how much it will cost and how you plan to procure external services.
+We will look for teams to show evidence that they have considered how your internal team will work with the team building the digital project, that there is sufficient capability to build and run the finished product, how much it will cost and how you plan to procure external services.
 
 **8. What is your overall plan for the project?**
 
 How will your idea be delivered in reality? How many sprints and periods of user testing do you expect? How long do you expect the discovery, alpha and beta phases to last?
 
-Evidence: 
+This doesn't mean a precisely detailed Gantt chart. We are looking for high-level milestones, dependencies and any hard-stops such as contract renewals, as well as a clear sense of what we be achieved by when.
 
 **9. What is the detailed plan for the next phase?**
 
 What ideas do you plan to test in this phase? What are your expected outcomes? How long will this phase last? How big is the team, what skills are in it, and how much will it cost?
 
-Evidence:
+Bilding digital services is an iterative process of experimentation and testing hypotheses. We are looking for teams to show they have a clear idea of what they're looking for, why, and how they plan to use a multidisciplinary team to test their theories.
 
 **10. How are you ensuring this product can be iteratively developed after launch?**
 
 How will you measure success? What provision have you made to acquire and fund digital capability responsible for maintaining and improving this product?
 
-Evidence:
+Too often, digital services get launched and then forgotten. We are looking for a clear plan that shows how the service will be operated and improved using feedback, and if there is a transition that involves replacing old services with the new proposition. 
 
-#### The spend control form 
+#### Completing a spend control form 
 
 Once you have completed a discovery phase, you should have much of the evidence needed to fill out a spending control form. All requests for digital spend approval will need to be accompanied one of these, to be assessed by the DH Digital Team in the first instance. GDS will not consider spend control forms that have not already been approved by the DH Digital Approvals Panel. 
 
