@@ -1,8 +1,6 @@
-This page sets out the spend controls processes that apply to digital services and websites. It has been designed for all DH and ALB teams working on digital projects. 
+This page sets out the spend controls processes that apply to digital services and websites. It has been written for all DH and ALB teams working on digital projects. 
 
-DH follows the controls and standards set down by the Cabinet Office. This document provides links to that material, as well as information on aspects specific to DH and ALBs. 
-
-Digital controls exist to make sure all digital products meet citizens’ needs and are cost-effective. Approval is required for: 
+DH follows the controls and standards set down by the Cabinet Office. Controls exist to make sure all digital products meet citizens’ needs and are cost-effective. Approval is required for: 
 
 * all spending on websites or digital services.
 * setting up new website domains not on GOV.UK or NHS.UK.
@@ -21,21 +19,21 @@ All new digital services must meet the Digital by Default Service Standard found
 
 ### Spend controls 
 ***
-The Cabinet Office introduced efficiency controls in May 2010. All new ICT projects over £1m, all paid for communications, advertising and marketing activity, and all digital projects over £100,000 are subject to approval.
+Since 2010, all new ICT projects over £1m, all paid for communications, advertising and marketing activity, and all digital projects over £100,000 are subject to controls.
 
 #### Scope of controls
 
-All central government bodies and ALBs are subject to these controls. This includes the Department of Health (DH), all arm’s-length bodies and organisations that are funded by DH or an ALB such as Genomics England or Skills for Care.
+The controls **apply** to all central government bodies and ALBs. This includes organisations that are funded by DH or an ALB such as Genomics England or Skills for Care.
 
-The controls do not apply to Clinical Commissioning Groups, Commissioning Support Units or the local NHS. However, if any of the above bodies are asked or commissioned to run a project and is given additional funds by DH and or an ALB or any other controlled body then the controls follow the funding and the activity is in scope. 
+The controls **do not apply** to Clinical Commissioning Groups, Commissioning Support Units or the local NHS. However, if these organisations are commissioned to run a project and given additional funds by DH and or any other controlled body, then the controls will apply to that funding and activity. 
 
-Spend controls apply to any central government or ALB spend regardless of the source of funding or the spending route. DH and ALB teams must also follow their delegated financial approval limits, and submit to the Investment Approvals section in DH Group Finance if an investment is more than £5m whole life cost.  
+Spend controls apply to any central government or ALB spending regardless of the funding source. DH and ALB teams must also follow their delegated financial approval limits, and submit to the Investment Approvals section of DH Group Finance if the lifetime investment cost is more than £5m.  
 
 #### Non-compliance
 
 Undertaking projects without prior CO approval breaches both government and department policy. If an organisation does not take steps to rectify such a breach with the CO’s support, the Minister for the Cabinet Office will notify the Public Accounts Committee and the Public Expenditure (Efficiency and Reform) Committee.
 
-#### Who approves?
+#### Who approves spending?
 
 All spending in the following categories requires approval from the **DH Digital Leader and GDS**:
 
@@ -45,9 +43,9 @@ All spending in the following categories requires approval from the **DH Digital
 * Digital transactions (new or redeveloped)
 * Identity assurance for the general public
 
-All spending the following categories requires approval from the **DH Digital Leader and - if more than £100,000 is requested - GDS**
+Spending on the following items requires approval from the **DH Digital Leader**. If the total amount is more than £100,000 is requested, **GDS** must also approve:
 
-* Any ‘business as usual’ changes, maintenance or refreshes: Includes: 
+* Any ‘business as usual’ changes, maintenance or refreshes 
 * Contracts (including amendments, extensions or renewals)
 * Licences
 * Expenditure through existing frameworks 
@@ -59,37 +57,35 @@ All spending the following categories requires approval from the **DH Digital Le
 ### Getting approval
 ***
 
-#### Pre-engagement
+#### Starting out
 
-Early engagement with the DH Digital Team is strongly encouraged. We provide you with support in iteratively developing your proposals and projects, as well as sharing best practice from others. The team also encourages joined-up working on similar proposals or existing services across organisational boundaries. 
+Early engagement with the DH Digital Team is strongly encouraged. We can support you with developing your proposals and projects, as well as sharing best practice from others. 
 
-To help us, as well as discussing individual projects as they arise, ALB Digital Leaders should share a forward plan of digital activity with the team on a quarterly basis. We also expect project teams to be familiar with the guidance set out in the Government Service Design Manual, and reflect this in their spend requests. 
+To help us, as well as discussing individual projects as they arise, ALB Digital Leaders should share a forward plan of digital activity with the team on a quarterly basis. We also expect project teams to be familiar with the guidance set out in the Government Service Design Manual, and reflect this in their requests. 
 
 Early engagement also allows the DH team to target support and plan engagement with GDS, which makes the whole approvals process quicker. Typically, approval can take anything from 2 to 6 months, from end to end. We want to speed this up.
 
 #### Discovery checklist
 
-The assurance team is looking for evidence that answers two questions about your digital idea - Is the right thing to do? Is the right way to do it?
-
-For every idea or proposition we look at, teams should be able to provide a good answer to 10 questions. These are the focus for every discovery phase of a project. Failing to consider or provide evidence for answering these questions is the most common reason for delay or rejection of ideas. 
+For every idea or proposition, teams should be able to provide evidence that answers 10 key questions before they apply for substantial investment. These are provide a focus for the discovery phase of a project. Failing to consider or provide evidence for answering these questions is the most common reason for delayed approvals. 
 
 **1. Who are your users?**
 
 What are the defining characteristics (demographics, motivations, attitudes, behaviours) of the people using this service or website? How many are there? How many will need assisted digital support? 
 
-Evidence: User personas are a useful way of capturing this information. 
+Evidence: [User personas and stories](https://www.gov.uk/service-manual/agile/writing-user-stories.html) are a useful way of capturing this information. 
 
 **2. What are their needs?**
 
 What requirements will each user group have of your service? How will these differ for those using assisted digital channels?
 
-Evidence: A prioritised list of user stories is the best way to summarise your findings. There are many ways of gathering evidence to create these set out in the service manual.
+Evidence: A prioritised list of [user stories](https://www.gov.uk/service-manual/agile/writing-user-stories.html) is the best way to summarise your findings. 
  
 **3. How are these needs being fulfilled now?**
 
 How are users currently doing what they need to do? How successfully are they doing it?
 
-Evidence: User journeys document the paths users currently take in order to do what they want. 
+Evidence: [User journeys](http://theuxreview.co.uk/user-journeys-beginners-guide/) document the paths users currently take in order to do what they want. 
 
 **4. How does your idea fit with wider strategic objectives?**
 
@@ -99,7 +95,7 @@ Evidence: Your Digital Roadmap (that should be shared with the DH Digital team q
 
 **5. What does your organisation currently do?**
 
-What does analytics tell you about the current website or service? What technology contracts do you have in place? What length and cost are they? How many people work on the current website or service, and what do they do?
+What does [analytics](https://www.gov.uk/service-manual/making-software/analytics-tools.html) tell you about the current website or service? What technology contracts do you have in place? What length and cost are they? How many people work on the current website or service, and what do they do?
 
 Evidence: 
 
