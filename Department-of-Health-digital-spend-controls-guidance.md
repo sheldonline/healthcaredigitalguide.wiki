@@ -3,10 +3,10 @@ This page sets out the spend controls processes that apply to digital services a
 DH follows the controls and standards set down by the Cabinet Office. The controls exist to make sure all digital products meet citizens’ needs and are cost-effective. Approval is required for: 
 
 * all spending on websites or digital services.
-* setting up new website domains not on (GOV.UK)[www.gov.uk] or NHS.UK.
+* setting up new website domains not on [GOV.UK](www.gov.uk) or NHS.UK.
 * any digital elements of a wider communications campaign.
 
-All new digital services must meet the (Digital by Default Service Standard)[https://www.gov.uk/service-manual/digital-by-default] found in the (Government Service Design Manual)[https://www.gov.uk/service-manual]. All new web domains must clearly be exempt from (GOV.UK)[www.gov.uk] and NHS.UK. 
+All new digital services must meet the [Digital by Default Service Standard](https://www.gov.uk/service-manual/digital-by-default) found in the [Government Service Design Manual](https://www.gov.uk/service-manual). All new web domains must clearly be exempt from [GOV.UK](www.gov.uk) and NHS.UK. 
 
 Questions or suggestions should be sent to DigitalProjects@dh.gsi.gov.uk.
 
@@ -39,13 +39,13 @@ Typically, approval can take anything from 2 to 6 months, from end to end. Early
 
 As well as discussing individual projects as they arise, ALB Digital Leaders should share a **forward plan of digital activity** with the team on a quarterly basis. This should set out what is happening when, and how it fits with the strategic plans of the organisation. 
 
-We also expect project teams to **read existing guidance** set out in the (Government Service Design Manual)[https://www.gov.uk/service-manual], and elsewhere on this wiki. 
+We also expect project teams to **read existing guidance** set out in the [Government Service Design Manual](https://www.gov.uk/service-manual), and elsewhere on this wiki. 
 
 Early engagement allows the DH team to target support and plan **engagement with GDS**, which makes the whole approvals process more straightforward later on. 
 
 #### Running a successful discovery
 
-Before coming to the DH team with a digital service proposition, teams should be able to provide evidence that answers 10 key questions. These provide a focus for the (discovery phase of a project)[https://www.gov.uk/service-manual/phases/discovery.html]. 
+Before coming to the DH team with a digital service proposition, teams should be able to provide evidence that answers 10 key questions. These provide a focus for the [discovery phase of a project](https://www.gov.uk/service-manual/phases/discovery.html). 
 
 Failing to answer these questions with clear evidence is the most common reason for delayed approvals. 
 
