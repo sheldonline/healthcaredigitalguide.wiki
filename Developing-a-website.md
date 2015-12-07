@@ -4,7 +4,7 @@ A service is something that helps people to do something. Our job is to uncover 
 
 The digital world has to connect to the real world, so we have to think about all aspects of a service, and make sure they add up to something that meets user needs.
 
-# Getting approval for websites
+## Getting approval for websites
 
 All spending proposals for a new website or the redevelopment of an existing website are subject to digital controls. Government policy is that government must not create competing sources of information outside GOV.UK on partner sites or microsites. 
 
