@@ -162,19 +162,19 @@ Spending on the following items requires approval from the **DH Digital Leader**
 * Feasibility, discovery, pilot and/or proof of concept studies
 * E-learning systems (if there is a citizen-facing element)
 
-#### Post Approval Changes 
+#### What if changes have to be made after approval is given?
 
 As a proposal moves through the alpha, beta, etc stages of approval, it is expected that some aspects may change. This could include cost. These changes should always be refinements of accuracy, rather than unplanned developments or increases in costs. 
 
 When approval is given, this is the maximum spend available to the project and must not be exceeded without a further submission. Any project that is likely to exceed the approved cost must be resubmitted for approval before any further funds can be used.  Approval of additional funds is not automatic and may be rejected.
 
-#### Retrospective Cases
+#### What if a project has been started without approval?
 
 In extreme circumstances it may be necessary to apply for retrospective approval.  In this case the same set of information needs to be provided at the same level of detail as would be provided for a non-retrospective application.  This will need to be accompanied by an explanation as to why the submission is retrospective and what steps are being taken to avoid any repeat of this situation.  
 
 It should be noted that there is no guarantee that approval will be granted, which may result in services being withdrawn.  
   
-#### Calculating budgets
+#### How do I calculate the amount I want approval to spend?
 
 Approval should be sought for the full lifetime cost of the service. In this context, a lifetime cost means the total cost of ownership, not just the costs relating to development, initial purchases or site build. 
 
