@@ -1,8 +1,9 @@
 #### When you should build an app
 
-[Government Digital Service policy on mobile apps](https://gds.blog.gov.uk/2013/03/12/were-not-appy-not-appy-at-all/)
+[Cabinet Office policy on mobile apps](https://gds.blog.gov.uk/2013/03/12/were-not-appy-not-appy-at-all/)
 
-Applies to: Central government
+* Provided by: GDS
+* Applies to: all new or existing mobile apps created by central government and ALBs
 
 #### Getting permission to build or develop an app
 
